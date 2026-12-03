@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ SITEURL }}/</loc></url>
+{% for p in pages -%}
+<url><loc>{{ SITEURL }}/{{ p.url }}</loc>{% if p.modified %}<lastmod>{{ p.modified.strftime('%Y-%m-%d') }}</lastmod>{% endif %}</url>
+{% endfor -%}
+<url><loc>{{ SITEURL }}/archives.html</loc></url>
+{% for a in articles|rejectattr('unlisted') -%}
+<url><loc>{{ SITEURL }}/{{ a.url }}</loc><lastmod>{{ (a.modified or a.date).strftime('%Y-%m-%d') }}</lastmod></url>
+{% endfor -%}
+</urlset>

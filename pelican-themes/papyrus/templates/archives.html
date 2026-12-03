@@ -5,7 +5,7 @@
 
 {% macro countyear(year) %}
 {% set name = namespace(y=0) %}
-{% for article in dates %}
+{% for article in dates|rejectattr('unlisted') %}
 {% if article.date | strftime('%Y') == year %}
 {% set name.y = name.y + 1 %}
 {% endif %}
@@ -15,7 +15,7 @@
 
 {% macro countmonth(month, year) %}
 {% set name = namespace(m=0) %}
-{% for article in dates %}
+{% for article in dates|rejectattr('unlisted') %}
 {% if article.date | strftime('%B') == month and article.date | strftime('%Y') == year %}
 {% set name.m = name.m + 1 %}
 {% endif %}
@@ -27,7 +27,7 @@
 <div class="md:mt-14 text-zinc-800 dark:text-zinc-300 pb-6">
     <h1 class="font-bold text-4xl my-10 px-1">Archive</h1>
     <ul class="flex-col">
-        {% for year, year_group in dates_page.object_list|groupby('date.year')|reverse %}
+        {% for year, year_group in dates_page.object_list|rejectattr('unlisted')|list|groupby('date.year')|reverse %}
         {% for month, month_group in year_group|groupby('date.month')|reverse %}
         {% for article in month_group %}
         {% if article == month_group[0] and article == year_group[0] %}
@@ -112,6 +112,7 @@
         {% endfor %}
         {% endfor %}
     </ul>
+    <p class="all-posts"><a href="{{ SITEURL }}/tags.html">Browse posts by tag →</a></p>
 </div>
 {% if dates_page.has_other_pages() %}
 {% include 'pagination.html' %}

@@ -5,10 +5,10 @@ Tags: intel,hardware,security,verification
 Summary: My Intel Blog post on IODyne, RTL dataflow tracking.
 
 At Intel I have been working on a method for tracking dataflow
-in RTL simulations to e.g. track stale date. The project is called
+in RTL simulations to e.g. track stale data. The project is called
 IODyne (named after iodine, the contrast fluid). I wrote about IODyne on the [Intel Security Practices
 Blog](https://www.intel.com/content/www/us/en/security/security-practices/blogs/improving-hardware-security-verification-iodyne.html).
-It is a a differential dataflow-tracking technique for pre-silicon hardware
+It is a differential dataflow-tracking technique for pre-silicon hardware
 security verification.
 
 The question IODyne answers: given a value in any

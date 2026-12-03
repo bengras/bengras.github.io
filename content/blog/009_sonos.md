@@ -2,6 +2,7 @@ Title: Nice solution to use PC as a Sonos audio source.
 Date: 2014-05-23 15:46
 Category: Blog
 Tags: sonos
+Unlisted: true
 Summary: 
 
 ![Embedded device]({static}/images/Sonos-company.png)

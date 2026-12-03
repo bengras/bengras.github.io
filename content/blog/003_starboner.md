@@ -2,6 +2,7 @@ Title: So I installed Android on the Beaglebone Black
 Date: 2014-04-13 1:19
 Category: Blog
 Tags: android,bbb
+Unlisted: true
 Summary: The upcoming Android space shooter running on the Beaglebone Black for the first time.
 
 My friend Goran is doing a great job at writing a space shooter game

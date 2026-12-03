@@ -6,8 +6,22 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content="Pelican" />
-    <meta name="description" content="{{ SITENAME }} Blog Posts">
-    <title>{% block title %} {{ SITENAME }} {% endblock %}</title>
+    {# Per-page description: articles and pages override page_description. #}
+    {% set page_desc %}{% block page_description %}{{ SITE_DESCRIPTION }}{% endblock %}{% endset %}
+    {% set page_title %}{% block title %}{{ SITE_TITLE or SITENAME }}{% endblock %}{% endset %}
+    {% set page_url = SITEURL ~ '/' ~ ('' if output_file == 'index.html' else output_file) %}
+    <meta name="description" content="{{ page_desc|striptags|trim|e }}">
+    <title>{{ page_title|striptags|trim }}</title>
+    <link rel="canonical" href="{{ page_url }}">
+    <meta property="og:site_name" content="{{ SITENAME }}">
+    <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+    <meta property="og:title" content="{{ page_title|striptags|trim|e }}">
+    <meta property="og:description" content="{{ page_desc|striptags|trim|e }}">
+    <meta property="og:url" content="{{ page_url }}">
+    {% if PROFILE_IMAGE %}
+    <meta property="og:image" content="{{ SITEURL }}/{{ PROFILE_IMAGE }}">
+    {% endif %}
+    <meta name="twitter:card" content="summary">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab|Ruda" />
     <link rel="stylesheet" type="text/css" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/main.css" />
@@ -16,6 +30,7 @@
     <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/stork.css">
     <link rel="stylesheet" media="screen and (prefers-color-scheme: dark)"
         href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/stork-dark.css">
+    <link rel="stylesheet" type="text/css" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/custom.css" />
     {% if FEED_ALL_ATOM %}
     <link
         href="{{ FEED_DOMAIN }}/{% if FEED_ALL_ATOM_URL %}{{ FEED_ALL_ATOM_URL }}{% else %}{{ FEED_ALL_ATOM }}{% endif %}"
@@ -42,6 +57,9 @@
     <nav class="sm:flex sm:justify-between xl:ml-32 pl-4 items-center">
         <div class="flex pt-4">
             <h1 class="font-semibold text-2xl"><a href="{{ SITEURL }}/">{{ SITENAME }}</a></h1>
+            {% if BUSINESS_NAME %}
+            <span class="brand-tag text-zinc-600 dark:text-zinc-400">{{ BUSINESS_NAME }}</span>
+            {% endif %}
             <button id="theme-toggle" type="button" aria-label="Light|Dark"
                 class="text-zinc-700 dark:text-zinc-400 rounded-full focus:outline-none text-sm ml-2 p-1">
                 <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20"
@@ -65,11 +83,6 @@
             {% endif %}
             <li class="mr-4 pt-6"><a {% if current=="archive" %} class="border-b-2 border-zinc-800 dark:border-zinc-300"
                     {% endif %} href="{{ SITEURL }}/archives.html">Archive</a></li>
-            <li class="mr-4 pt-6"><a {% if current=="categories" %}
-                    class="border-b-2 border-zinc-800 dark:border-zinc-300" {% endif %}
-                    href="{{ SITEURL }}/categories.html">Categories</a></li>
-            <li class="mr-4 pt-6"><a {% if current=="tags" %} class="border-b-2 border-zinc-800 dark:border-zinc-300"
-                    {% endif %} href="{{ SITEURL }}/tags.html">Tags</a></li>
         </ul>
     </nav>
     <div class="flex-grow md:max-w-screen-md md:mx-auto md:w-3/4 px-4">

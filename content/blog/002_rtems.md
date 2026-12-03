@@ -2,6 +2,7 @@ Title: I want to get into RTEMS
 Date: 2014-04-10 2:46
 Category: Blog
 Tags: rtems
+Unlisted: true
 Summary: I really want to know everything about RTEMS.
 
 My day job is programming Minix. It has been for over 9 years.  I've

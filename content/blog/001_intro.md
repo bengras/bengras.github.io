@@ -2,6 +2,7 @@ Title: First post
 Date: 2014-04-10 2:36
 Category: Blog
 Tags: pelican
+Unlisted: true
 Summary: I have started a blog and this is the first post for now.
 
 This is the first post on my new blog. I decided I wanted a blog after

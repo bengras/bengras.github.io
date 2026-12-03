@@ -2,7 +2,8 @@ Title: BAndroid: How Google killed two-factor authentication
 Date: 2015-09-23 1:00
 Category: Blog
 Tags: android,security
-Summary: A Android vulnerability called BAnderoid is found and described. This work was done by members of the VU University security research group.
+Unlisted: true
+Summary: An Android vulnerability called BAndroid is found and described. This work was done by members of the VU University security research group.
 
 Explain Like I'm 5
 ===================

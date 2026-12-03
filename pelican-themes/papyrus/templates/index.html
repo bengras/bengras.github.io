@@ -4,42 +4,80 @@
 
 {% block content_title %}
 {% if not category and not tag %}
-<div class="my-12 md:my-24 text-zinc-800 dark:text-zinc-300">
-  {% if SUBTITLE %}
-  <h1 class="mb-6 text-3xl font-bold">{{ SUBTITLE }}</h1>
-  {%endif%}
-  {%if SUBTEXT %}
-  <p class="mb-8 text-zinc-600 dark:text-zinc-400"> {{ SUBTEXT }}</p>
-  {% endif %}
-  {% if SOCIAL or FEED_ALL_ATOM or FEED_ALL_RSS %}
-  <ul class="flex px-2 space-x-4 text-lg">
+<div class="hero text-zinc-800 dark:text-zinc-300">
+  <div class="hero-head">
+    {% if PROFILE_IMAGE %}
+    <img class="hero-photo" src="{{ SITEURL }}/{{ PROFILE_IMAGE }}" alt="{{ AUTHOR }}" width="88" height="88">
+    {% endif %}
+    <div>
+      {% if SUBTITLE %}
+      <h1 class="text-3xl font-bold">{{ SUBTITLE }}</h1>
+      {%endif%}
+      {%if SUBTEXT %}
+      <p class="hero-sub text-zinc-600 dark:text-zinc-400"> {{ SUBTEXT }}</p>
+      {% endif %}
+    </div>
+  </div>
+  {% if SOCIAL or CONTACT_EMAIL or FEED_ALL_ATOM or FEED_ALL_RSS %}
+  <ul class="hero-links">
+    {% if CONTACT_EMAIL %}
+    <li><a href="mailto:{{ CONTACT_EMAIL }}" title="Email" aria-label="Email"><i class="fa fa-envelope"
+          aria-hidden="true"></i><span>Email</span></a></li>
+    {% endif %}
     {% for name, link in SOCIAL %}
-    <li><a href="{{ link }}" target="_blank" rel="noopener noreferrer" title="{{ name|capitalize}}"
-        aria-label="{{ name|capitalize }}"><i class="fab fa-{{ name }} fa-lg"></i></a></li>
+    <li><a href="{{ link }}" target="_blank" rel="noopener noreferrer me" title="{{ name|capitalize}}"
+        aria-label="{{ name|capitalize }}"><i class="fab fa-{{ name }}" aria-hidden="true"></i><span>{{ 'GitHub' if name == 'github' else ('LinkedIn' if name == 'linkedin' else name|capitalize) }}</span></a></li>
     {% endfor %}
     {% if FEED_ALL_ATOM %}
-    <li><a href="{{ FEED_DOMAIN }}/
-                        {% if FEED_ALL_ATOM_URL %}{{ FEED_ALL_ATOM_URL }}{% else %}{{ FEED_ALL_ATOM }}{% endif %}"
-        type="application/atom+xml" title="{{ FEED_ALL_ATOM }}" rel="alternate"><i class="fa fa-rss fa-lg"
-          aria-hidden="true"></i></a>
+    <li><a href="{{ FEED_DOMAIN }}/{% if FEED_ALL_ATOM_URL %}{{ FEED_ALL_ATOM_URL }}{% else %}{{ FEED_ALL_ATOM }}{% endif %}"
+        type="application/atom+xml" title="Atom feed" rel="alternate"><i class="fa fa-rss"
+          aria-hidden="true"></i><span>Feed</span></a>
     </li>
     {% endif %}
     {% if FEED_ALL_RSS %}
-    <li><a href="{{ FEED_DOMAIN }}/
-                        {% if FEED_ALL_RSS_URL %}{{ FEED_ALL_RSS_URL }}{% else %}{{ FEED_ALL_RSS }}{% endif %}"
-        type="application/rss+xml" title="{{ FEED_ALL_RSS }}" rel="alternate"><i class="fa fa-rss fa-lg"
-          aria-hidden="true"></i></a>
+    <li><a href="{{ FEED_DOMAIN }}/{% if FEED_ALL_RSS_URL %}{{ FEED_ALL_RSS_URL }}{% else %}{{ FEED_ALL_RSS }}{% endif %}"
+        type="application/rss+xml" title="RSS feed" rel="alternate"><i class="fa fa-rss"
+          aria-hidden="true"></i><span>RSS</span></a>
     </li>
     {% endif %}
   </ul>
   {% endif %}
 </div>
+
+{% if HIGHLIGHTS %}
+<section class="highlights bg-white dark:bg-zinc-800 rounded-lg" aria-labelledby="highlights-title">
+  <h2 id="highlights-title" class="section-label">Highlights</h2>
+  <ul>
+    {% for what, detail, link in HIGHLIGHTS %}
+    <li>
+      <a href="{% if link.startswith('/') %}{{ SITEURL }}{% endif %}{{ link }}">
+        <span class="hl-what">{{ what }}</span>
+        <span class="hl-detail text-zinc-600 dark:text-zinc-400">{{ detail }}</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="highlights-more"><a href="{{ SITEURL }}/pages/research.html">Publications, talks, awards and patents →</a></p>
+</section>
+{% endif %}
+
+<h2 class="section-label section-label-posts text-zinc-800 dark:text-zinc-300">Posts</h2>
 {% endif %}
 {% endblock %}
 
+{#- Home page: newest HOME_POSTS posts, minus unlisted ones. Tag and
+    category pages: everything filed there. -#}
+{% if not category and not tag %}
+{% set listed = articles|rejectattr('unlisted')|list %}
+{% set shown = listed[:HOME_POSTS] if HOME_POSTS else listed %}
+{% else %}
+{% set listed = articles_page.object_list %}
+{% set shown = listed %}
+{% endif %}
+
 <div class="py-1">
   <ul>
-    {% for article in articles_page.object_list %}
+    {% for article in shown %}
     <li class="transition ease-in active:-translate-y-1 active:scale-110 duration-75">
       <a href="{{ SITEURL }}/{{ article.url }}" rel="bookmark" title="Permalink to {{ article.title|striptags }}">
         <div class="bg-white dark:bg-zinc-800 p-4 md:p-6 mb-4 rounded-lg">
@@ -47,15 +85,15 @@
             <h1>{{ article.title }}</h1>
           </header>
           <div class="max-w-7xl container mx-auto my-4 justify-center overflow-hidden mb-2 text-sm text-zinc-800 dark:text-zinc-400
-          prose lg:max-w-none prose-headings:text-zinc-800 prose-headings:dark:text-zinc-300 
-          prose-h1:text-3xl prose-headings:font-semibold 
+          prose lg:max-w-none prose-headings:text-zinc-800 prose-headings:dark:text-zinc-300
+          prose-h1:text-3xl prose-headings:font-semibold
           prose-pre:bg-zinc-200 prose-pre:text-zinc-800
           dark:prose-pre:bg-zinc-800 dark:prose-pre:text-zinc-200
           prose-blockquote:text-zinc-800
           dark:prose-blockquote:text-zinc-200
           prose-a:text-gray-500
           dark:prose-a:text-gray-400
-          dark:prose-strong:text-zinc-200 
+          dark:prose-strong:text-zinc-200
           dark:prose-code:text-zinc-200
           dark:prose-code:bg-zinc-800
           prose-code:bg-zinc-200
@@ -83,7 +121,11 @@
     {% endfor %}
   </ul>
 </div>
-{% if articles_page.has_other_pages() %}
+{% if not category and not tag %}
+{% if listed|length > shown|length %}
+<p class="all-posts"><a href="{{ SITEURL }}/archives.html">All {{ listed|length }} posts in the archive →</a></p>
+{% endif %}
+{% elif articles_page.has_other_pages() %}
 {% include 'pagination.html' %}
 {% endif %}
 

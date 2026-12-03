@@ -130,7 +130,7 @@ experimentation on.
 
 ## Now what?
 
-[More LLVM-bsed projects here](http://llvm.org/ProjectsWithLLVM/).
+[More LLVM-based projects here](http://llvm.org/ProjectsWithLLVM/).
 
 ## Acknowledgements
 
