@@ -52,9 +52,6 @@ HIGHLIGHTS = (
      "firmware fuzzing and pre-silicon RTL dataflow tracking (CellIFT, "
      "USENIX Security '22; IODyne); two US patents",
      '/pages/research.html#patents'),
-    ('RTEMS Foundation',
-     'founding board member',
-     '/pages/research.html#service'),
 )
 # How many posts the home page lists before pointing at the archive.
 HOME_POSTS = 8
