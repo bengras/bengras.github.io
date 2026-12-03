@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>Shrike Systems</title><link href="https://www.shrike-systems.com/" rel="alternate"/><link href="https://www.shrike-systems.com/feeds/all.atom.xml" rel="self"/><id>https://www.shrike-systems.com/</id><updated>2026-10-15T12:00:00+02:00</updated><entry><title>The Fuzzer at the Coffee Machine</title><link href="https://www.shrike-systems.com/the-fuzzer-at-the-coffee-machine.html" rel="alternate"/><published>2026-10-15T12:00:00+02:00</published><updated>2026-10-15T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2026-10-15:/the-fuzzer-at-the-coffee-machine.html</id><summary type="html">&lt;p&gt;Our Intel Security Practices Blog post on fuzzing embedded firmware in simulation-based SoC environments.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Together with Eric Alata, Beno&amp;icirc;t Morgan, and Neer Roggel I wrote about
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Ben Gras</title><link href="https://www.shrike-systems.com/" rel="alternate"/><link href="https://www.shrike-systems.com/feeds/all.atom.xml" rel="self"/><id>https://www.shrike-systems.com/</id><updated>2026-10-15T12:00:00+02:00</updated><entry><title>The Fuzzer at the Coffee Machine</title><link href="https://www.shrike-systems.com/the-fuzzer-at-the-coffee-machine.html" rel="alternate"/><published>2026-10-15T12:00:00+02:00</published><updated>2026-10-15T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2026-10-15:/the-fuzzer-at-the-coffee-machine.html</id><summary type="html">&lt;p&gt;Our Intel Security Practices Blog post on fuzzing embedded firmware in simulation-based SoC environments.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Together with Eric Alata, Beno&amp;icirc;t Morgan, and Neer Roggel I wrote about
 how we fuzz embedded firmware, on the &lt;a href="https://www.intel.com/content/www/us/en/security/security-practices/blogs/the-fuzzer-at-the-coffee-machine.html"&gt;Intel Security Practices
 Blog&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="intel"/><category term="fuzzing"/><category term="firmware"/></entry><entry><title>IODyne: precise dataflow tracking in hardware</title><link href="https://www.shrike-systems.com/iodyne-precise-dataflow-tracking-in-hardware.html" rel="alternate"/><published>2025-10-16T12:00:00+02:00</published><updated>2025-10-16T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2025-10-16:/iodyne-precise-dataflow-tracking-in-hardware.html</id><summary type="html">&lt;p&gt;My Intel Blog post on IODyne, RTL dataflow tracking.&lt;/p&gt;</summary><content type="html">&lt;p&gt;At Intel I have been working on a method for tracking dataflow
-in RTL simulations to e.g. track stale date. The project is called
+in RTL simulations to e.g. track stale data. The project is called
 IODyne (named after iodine, the contrast fluid). I wrote about IODyne on the &lt;a href="https://www.intel.com/content/www/us/en/security/security-practices/blogs/improving-hardware-security-verification-iodyne.html"&gt;Intel Security Practices
 Blog&lt;/a&gt;.
-It is a a differential dataflow-tracking technique for pre-silicon hardware
+It is a differential dataflow-tracking technique for pre-silicon hardware
 security verification.&lt;/p&gt;
 &lt;p&gt;The question IODyne answers: given a value in any
 hardware buffer, where does it go, and which other values does it
@@ -17,7 +17,118 @@ October 20, 2026 &amp;mdash; &lt;a href="https://patentsgazette.uspto.gov/week42
 security issues in a hardware design using register transfer level
 (RTL) information flow
 tracking"&lt;/a&gt;,
-assigned to Intel.&lt;/p&gt;</content><category term="Blog"/><category term="intel"/><category term="hardware"/><category term="security"/><category term="verification"/></entry><entry><title>BAndroid: How Google killed two-factor authentication</title><link href="https://www.shrike-systems.com/bandroid-how-google-killed-two-factor-authentication.html" rel="alternate"/><published>2015-09-23T01:00:00+02:00</published><updated>2015-09-23T01:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2015-09-23:/bandroid-how-google-killed-two-factor-authentication.html</id><summary type="html">&lt;p&gt;A Android vulnerability called BAnderoid is found and described. This work was done by members of the VU University security research group.&lt;/p&gt;</summary><content type="html">&lt;h1 id="explain-like-im-5"&gt;Explain Like I'm 5&lt;/h1&gt;
+assigned to Intel.&lt;/p&gt;</content><category term="Blog"/><category term="intel"/><category term="hardware"/><category term="security"/><category term="verification"/></entry><entry><title>DramaQueen at hardwear.io Netherlands 2024</title><link href="https://www.shrike-systems.com/dramaqueen-at-hardwear-io-netherlands-2024.html" rel="alternate"/><published>2024-10-25T16:00:00+02:00</published><updated>2024-10-25T16:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2024-10-25:/dramaqueen-at-hardwear-io-netherlands-2024.html</id><summary type="html">&lt;p&gt;My talk on side channels in DRAM at hardwear.io Netherlands 2024.&lt;/p&gt;</summary><content type="html">&lt;p&gt;I presented &lt;a href="https://hardwear.io/talks/dramaqueen-revisiting-side-channels-in-dram/"&gt;DramaQueen: Revisiting Side Channels in
+DRAM&lt;/a&gt;
+at hardwear.io Netherlands 2024 in Amsterdam. It is joint work with
+Victor van der Veen; the paper is in &lt;a href="https://www.shrike-systems.com/dramaqueen-at-dramsec-23.html"&gt;the post about DRAMSec
+'23&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=6JoooVxJHqQ"&gt;hardwear.io Netherlands 2024&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>William C. Carter PhD Dissertation Award</title><link href="https://www.shrike-systems.com/william-c-carter-phd-dissertation-award.html" rel="alternate"/><published>2023-06-28T12:00:00+02:00</published><updated>2023-06-28T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2023-06-28:/william-c-carter-phd-dissertation-award.html</id><summary type="html">&lt;p&gt;My PhD thesis received the William C. Carter PhD Dissertation Award in Dependability for 2023.&lt;/p&gt;</summary><content type="html">&lt;p&gt;My PhD thesis, &lt;a href="https://hdl.handle.net/1871.1/af1080bc-4efa-4fef-a1a3-257fa060cfb5"&gt;Side Channel Security Risks in Commodity
+Microarchitectures&lt;/a&gt;,
+received the &lt;a href="https://www.dependability.org/?page_id=376"&gt;William C. Carter PhD Dissertation Award in
+Dependability&lt;/a&gt; for 2023. I
+gave the acceptance presentation at DSN 2023 in Porto.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="side-channels"/><category term="phd"/><category term="awards"/></entry><entry><title>DramaQueen at DRAMSec '23</title><link href="https://www.shrike-systems.com/dramaqueen-at-dramsec-23.html" rel="alternate"/><published>2023-06-17T12:00:00+02:00</published><updated>2023-06-17T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2023-06-17:/dramaqueen-at-dramsec-23.html</id><summary type="html">&lt;p&gt;Our paper on side channels in DRAM at DRAMSec '23.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://dramsec.ethz.ch/papers/dramaqueen.pdf"&gt;DramaQueen: Revisiting Side Channels in
+DRAM&lt;/a&gt;, joint work with
+Victor van der Veen, was presented at &lt;a href="https://dramsec.ethz.ch/2023.html"&gt;DRAMSec
+'23&lt;/a&gt;, the workshop on DRAM security
+co-located with ISCA.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=Mn_DVqSe-OE"&gt;DRAMSec '23&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>EuroSys Roger Needham PhD Award</title><link href="https://www.shrike-systems.com/eurosys-roger-needham-phd-award.html" rel="alternate"/><published>2023-05-08T12:00:00+02:00</published><updated>2023-05-08T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2023-05-08:/eurosys-roger-needham-phd-award.html</id><summary type="html">&lt;p&gt;My PhD thesis received the EuroSys Roger Needham PhD Award for 2023.&lt;/p&gt;</summary><content type="html">&lt;p&gt;My PhD thesis, &lt;a href="https://hdl.handle.net/1871.1/af1080bc-4efa-4fef-a1a3-257fa060cfb5"&gt;Side Channel Security Risks in Commodity
+Microarchitectures&lt;/a&gt;,
+received the &lt;a href="https://www.eurosys.org/awards/roger-needham-phd-award"&gt;EuroSys Roger Needham PhD
+Award&lt;/a&gt; for
+2023.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="side-channels"/><category term="phd"/><category term="awards"/></entry><entry><title>Patent granted: power monitoring isolation in a processor</title><link href="https://www.shrike-systems.com/patent-granted-power-monitoring-isolation-in-a-processor.html" rel="alternate"/><published>2022-11-08T12:00:00+01:00</published><updated>2022-11-08T12:00:00+01:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2022-11-08:/patent-granted-power-monitoring-isolation-in-a-processor.html</id><summary type="html">&lt;p&gt;US Patent 11,493,975 was granted.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://patents.google.com/patent/US11493975B2/en"&gt;US Patent 11,493,975&lt;/a&gt;,
+"System, apparatus and method for providing power monitoring isolation
+in a processor", was granted on November 8, 2022. Neer Roggel and I
+are the inventors; it is assigned to Intel.&lt;/p&gt;</content><category term="Blog"/><category term="intel"/><category term="hardware"/><category term="security"/><category term="patents"/></entry><entry><title>CellIFT at USENIX Security '22</title><link href="https://www.shrike-systems.com/cellift-at-usenix-security-22.html" rel="alternate"/><published>2022-08-11T12:00:00+02:00</published><updated>2022-08-11T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2022-08-11:/cellift-at-usenix-security-22.html</id><summary type="html">&lt;p&gt;Our paper on CellIFT, information flow tracking in RTL at the cell level, at USENIX Security '22.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://www.usenix.org/conference/usenixsecurity22/presentation/solt"&gt;CellIFT: Leveraging Cells for Scalable and Precise Dynamic
+Information Flow Tracking in
+RTL&lt;/a&gt;
+was presented at USENIX Security '22 in Boston. Flavien Solt is the
+first author; it is joint work with him and Kaveh Razavi at ETH Z&amp;uuml;rich.&lt;/p&gt;
+&lt;p&gt;CellIFT tracks information flow dynamically in RTL. It instruments a
+hardware design at the level of cells, which makes the tracking both
+precise and scalable.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=d4levPMrBXY"&gt;USENIX Security '22&lt;/a&gt;. The code is
+&lt;a href="https://github.com/comsec-group/cellift-meta"&gt;on GitHub&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="intel"/><category term="verification"/></entry><entry><title>PhD, cum laude</title><link href="https://www.shrike-systems.com/phd-cum-laude.html" rel="alternate"/><published>2022-06-03T12:00:00+02:00</published><updated>2022-06-03T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2022-06-03:/phd-cum-laude.html</id><summary type="html">&lt;p&gt;My PhD thesis, Side Channel Security Risks in Commodity Microarchitectures.&lt;/p&gt;</summary><content type="html">&lt;p&gt;The Vrije Universiteit Amsterdam awarded me a PhD, cum laude, for my
+thesis &lt;a href="https://hdl.handle.net/1871.1/af1080bc-4efa-4fef-a1a3-257fa060cfb5"&gt;Side Channel Security Risks in Commodity
+Microarchitectures&lt;/a&gt;.
+I was advised by Herbert Bos and Cristiano Giuffrida.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="side-channels"/><category term="phd"/></entry><entry><title>NetCAT at IEEE S&amp;P '20</title><link href="https://www.shrike-systems.com/netcat-at-ieee-sp-20.html" rel="alternate"/><published>2020-05-18T12:00:00+02:00</published><updated>2020-05-18T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2020-05-18:/netcat-at-ieee-sp-20.html</id><summary type="html">&lt;p&gt;Our paper on NetCAT, a cache side channel exploited over the network, at IEEE S&amp;amp;P '20.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://download.vusec.net/papers/netcat_sp20.pdf"&gt;NetCAT: Practical Cache Attacks from the
+Network&lt;/a&gt; appeared
+at the IEEE Symposium on Security and Privacy 2020. Michael Kurth is
+the first author; it is joint work with Dennis Andriesse, Cristiano
+Giuffrida, Herbert Bos, and Kaveh Razavi.&lt;/p&gt;
+&lt;p&gt;NetCAT shows that a cache side channel can be exploited over the
+network, through DDIO on Intel server processors, without running any
+code on the victim machine.&lt;/p&gt;
+&lt;p&gt;The issue was assigned CVE-2019-11184, and the paper was nominated for
+the Pwnie Award for Most Innovative Research.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=-H9Di784U6o"&gt;IEEE S&amp;amp;P '20&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;More on the &lt;a href="https://www.vusec.net/projects/netcat/"&gt;VUSec project page&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>ABSynthe at NDSS '20</title><link href="https://www.shrike-systems.com/absynthe-at-ndss-20.html" rel="alternate"/><published>2020-02-25T12:00:00+01:00</published><updated>2020-02-25T12:00:00+01:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2020-02-25:/absynthe-at-ndss-20.html</id><summary type="html">&lt;p&gt;Our paper on ABSynthe, automatic black-box side-channel synthesis, at NDSS '20.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://www.ndss-symposium.org/ndss-paper/absynthe-automatic-blackbox-side-channel-synthesis-on-commodity-microarchitectures/"&gt;ABSynthe: Automatic Blackbox Side-channel Synthesis on
+Commodity
+Microarchitectures&lt;/a&gt;
+was presented at NDSS '20 in San Diego. It is joint work with
+Cristiano Giuffrida, Michael Kurth, Herbert Bos, and Kaveh Razavi.&lt;/p&gt;
+&lt;p&gt;ABSynthe takes a target program and a microarchitecture as inputs and
+automatically synthesizes a side channel for them, treating the CPU as
+a black box.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=7OdZiISJlxE"&gt;NDSS '20&lt;/a&gt;. The code is &lt;a href="https://github.com/vusec/absynthe"&gt;on
+GitHub&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>TLBleed at USENIX Security and Black Hat USA</title><link href="https://www.shrike-systems.com/tlbleed-at-usenix-security-and-black-hat-usa.html" rel="alternate"/><published>2018-08-16T12:00:00+02:00</published><updated>2018-08-16T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2018-08-16:/tlbleed-at-usenix-security-and-black-hat-usa.html</id><summary type="html">&lt;p&gt;Our paper on TLBleed, a side channel through the TLB, at USENIX Security '18 and Black Hat USA '18.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://www.usenix.org/conference/usenixsecurity18/presentation/gras"&gt;Translation Leak-aside Buffer: Defeating Cache Side-channel
+Protections with TLB
+Attacks&lt;/a&gt;,
+known as TLBleed, was presented at USENIX Security '18 in Baltimore.
+It is joint work with Kaveh Razavi, Herbert Bos, and Cristiano
+Giuffrida. The week before, I presented it at Black Hat USA '18 as
+"TLBleed: When Protecting Your CPU Caches is Not Enough".&lt;/p&gt;
+&lt;p&gt;TLBleed is a side channel through the TLB, which hyperthreads share.
+It leaks information from a thread running on the same core even when
+cache side-channel protections are in place.&lt;/p&gt;
+&lt;p&gt;The disclosure prompted OpenBSD to disable SMT by default.&lt;/p&gt;
+&lt;p&gt;Talk recordings:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=LFvd0UaxL-0"&gt;USENIX Security '18&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=ZBq7VMIkgPk"&gt;Black Hat USA '18&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=PQzbtrxaYWQ"&gt;hardwear.io '18&lt;/a&gt;, with Kaveh Razavi&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=d63I7fHdI_U"&gt;NLUUG, November 2018&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There are also two short teaser videos: &lt;a href="https://www.youtube.com/watch?v=jYt8GMyHv_s"&gt;one from
+VUSec&lt;/a&gt; and &lt;a href="https://www.youtube.com/watch?v=wlfwgOxcFZM"&gt;one for USENIX
+Security&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;More on the &lt;a href="https://www.vusec.net/projects/tlbleed/"&gt;VUSec project
+page&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>Dutch Cyber Security Research Paper Award</title><link href="https://www.shrike-systems.com/dutch-cyber-security-research-paper-award.html" rel="alternate"/><published>2018-03-20T16:00:00+01:00</published><updated>2018-03-20T16:00:00+01:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2018-03-20:/dutch-cyber-security-research-paper-award.html</id><summary type="html">&lt;p&gt;ASLR on the Line won the Dutch Cyber Security best Research Paper Award at ICT.OPEN 2018.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://www.shrike-systems.com/aslr-on-the-line-at-ndss-17.html"&gt;ASLR on the Line&lt;/a&gt; won the Dutch
+Cyber Security best Research Paper (DCSRP) Award at ICT.OPEN 2018 in
+Amersfoort. See the &lt;a href="https://www.vusec.net/2018/03/anc-wins-dcsrp-award-ictopen-2018/"&gt;VUSec
+announcement&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="side-channels"/><category term="awards"/></entry><entry><title>Pwnie Award for Most Innovative Research</title><link href="https://www.shrike-systems.com/pwnie-award-for-most-innovative-research.html" rel="alternate"/><published>2017-07-26T20:00:00+02:00</published><updated>2017-07-26T20:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2017-07-26:/pwnie-award-for-most-innovative-research.html</id><summary type="html">&lt;p&gt;ASLR on the Line won the 2017 Pwnie Award for Most Innovative Research.&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://pwnies.com/aslr-on-the-line/"&gt;ASLR on the Line&lt;/a&gt; won the Pwnie
+Award for Most Innovative Research at Black Hat USA 2017 in Las Vegas.&lt;/p&gt;
+&lt;p&gt;The paper is joint work with Kaveh Razavi, Erik Bosman, Herbert Bos,
+and Cristiano Giuffrida; see &lt;a href="https://www.shrike-systems.com/aslr-on-the-line-at-ndss-17.html"&gt;the post about it&lt;/a&gt;
+and the &lt;a href="https://www.vusec.net/2017/07/anc-wins-pwnie-award-blackhat-usa-2017/"&gt;VUSec
+announcement&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="side-channels"/><category term="awards"/></entry><entry><title>ASLR on the Line at NDSS '17</title><link href="https://www.shrike-systems.com/aslr-on-the-line-at-ndss-17.html" rel="alternate"/><published>2017-02-27T12:00:00+01:00</published><updated>2017-02-27T12:00:00+01:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2017-02-27:/aslr-on-the-line-at-ndss-17.html</id><summary type="html">&lt;p&gt;Our paper on AnC, a cache side channel on the MMU that breaks ASLR from JavaScript, at NDSS '17.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://www.ndss-symposium.org/ndss2017/ndss-2017-programme/aslrcache-practical-cache-attacks-mmu/"&gt;ASLR on the Line: Practical Cache Attacks on the
+MMU&lt;/a&gt;
+was presented at NDSS '17 in San Diego. It is joint work with Kaveh
+Razavi, Erik Bosman, Herbert Bos, and Cristiano Giuffrida.&lt;/p&gt;
+&lt;p&gt;The attack, AnC, uses the traces that the MMU's page-table walks leave
+in the CPU cache to derandomize ASLR from JavaScript in a browser.&lt;/p&gt;
+&lt;p&gt;The disclosure led to CVE-2017-5925 (Intel), CVE-2017-5926 (AMD),
+CVE-2017-5927 (ARM) and CVE-2017-5928 (browsers), and prompted Apple
+to deploy security measures in Safari. I also presented the work at
+Summercon '17 and POC '17.&lt;/p&gt;
+&lt;p&gt;Talk recording: &lt;a href="https://www.youtube.com/watch?v=oX9IJBL0iC4"&gt;NDSS '17&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;More on the &lt;a href="https://www.vusec.net/projects/anc/"&gt;VUSec project page&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="side-channels"/></entry><entry><title>Flip Feng Shui at USENIX Security '16</title><link href="https://www.shrike-systems.com/flip-feng-shui-at-usenix-security-16.html" rel="alternate"/><published>2016-08-10T12:00:00+02:00</published><updated>2016-08-10T12:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2016-08-10:/flip-feng-shui-at-usenix-security-16.html</id><summary type="html">&lt;p&gt;Our paper on Flip Feng Shui, which combines Rowhammer with memory deduplication, at USENIX Security '16.&lt;/p&gt;</summary><content type="html">&lt;p&gt;Our paper &lt;a href="https://www.usenix.org/conference/usenixsecurity16/technical-sessions/presentation/razavi"&gt;Flip Feng Shui: Hammering a Needle in the Software
+Stack&lt;/a&gt;
+was presented at USENIX Security '16 in Austin. It is joint work with
+Kaveh Razavi, Erik Bosman, Bart Preneel, Cristiano Giuffrida, and
+Herbert Bos.&lt;/p&gt;
+&lt;p&gt;Flip Feng Shui combines Rowhammer with memory deduplication to flip
+bits in another virtual machine's memory, at a place the attacker
+picks.&lt;/p&gt;
+&lt;p&gt;After the disclosure (NCSC FS-2016-05), many cloud vendors disabled
+memory deduplication and GnuPG deployed extra security options. I also
+presented the work at Black Hat Europe '16 and POC '16.&lt;/p&gt;
+&lt;p&gt;Talk recordings:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=LxPeVOVgcHY"&gt;USENIX Security '16&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.youtube.com/watch?v=0Nrpc1IOarI"&gt;Black Hat Europe '16&lt;/a&gt;, as "Flip Feng Shui: Rowhammering the VM's Isolation"&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;More on the &lt;a href="https://www.vusec.net/projects/flip-feng-shui/"&gt;VUSec project
+page&lt;/a&gt;.&lt;/p&gt;</content><category term="Blog"/><category term="security"/><category term="hardware"/><category term="rowhammer"/></entry><entry><title>BAndroid: How Google killed two-factor authentication</title><link href="https://www.shrike-systems.com/bandroid-how-google-killed-two-factor-authentication.html" rel="alternate"/><published>2015-09-23T01:00:00+02:00</published><updated>2015-09-23T01:00:00+02:00</updated><author><name>Ben Gras</name></author><id>tag:www.shrike-systems.com,2015-09-23:/bandroid-how-google-killed-two-factor-authentication.html</id><summary type="html">&lt;p&gt;An Android vulnerability called BAndroid is found and described. This work was done by members of the VU University security research group.&lt;/p&gt;</summary><content type="html">&lt;h1 id="explain-like-im-5"&gt;Explain Like I'm 5&lt;/h1&gt;
 &lt;p&gt;Do you know those banks that use text messages on your phone to double-check who you are when you want to do an transaction on their website with your account? It's extra safe, because people can't steal your phone. Wrong, it's not safe. If you're using an Android phone. It's bad. This post explains how and why.&lt;/p&gt;
 &lt;p&gt;We do this so we can pressure Google into removing the feature from Android that makes this possible.&lt;/p&gt;
 &lt;p&gt;Is that all you wanted to know? Ok. How about a FAQ?
@@ -605,7 +716,7 @@ unusual, perhaps unique, in supporting bitcode builds in its own codebase.
 And therefore is a uniquely enticing platform to do OS-level LLVM transform
 experimentation on.&lt;/p&gt;
 &lt;h2 id="now-what"&gt;Now what?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="http://llvm.org/ProjectsWithLLVM/"&gt;More LLVM-bsed projects here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://llvm.org/ProjectsWithLLVM/"&gt;More LLVM-based projects here&lt;/a&gt;.&lt;/p&gt;
 &lt;h2 id="acknowledgements"&gt;Acknowledgements&lt;/h2&gt;
 &lt;p&gt;My thanks to &lt;a href="http://www.cs.vu.nl/~giuffrida/"&gt;Cristiano Giuffrida&lt;/a&gt; who
 kindly reviewed a draft of this post and substantially improved upon it.
