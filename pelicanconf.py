@@ -50,7 +50,7 @@ HIGHLIGHTS = (
      '/pages/research.html#awards'),
     ('Intel, since 2019',
      "firmware fuzzing and pre-silicon RTL dataflow tracking (CellIFT, "
-     "USENIX Security '22; IODyne); two US patents",
+     "USENIX Security '22; IODyne); two granted US patents",
      '/pages/research.html#patents'),
 )
 # How many posts the home page lists before pointing at the archive.
